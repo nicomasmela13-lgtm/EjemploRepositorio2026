@@ -9,5 +9,9 @@ package models;
  * @author nicom
  */
 public class Carro {
-    
+
+    private int idCarro;
+    private String marca;
+    private String modelo;
+
 }
