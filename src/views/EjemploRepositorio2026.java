@@ -18,5 +18,7 @@ public class EjemploRepositorio2026 {
         double num1=2.0;
         
         System.out.println("Hola Mundo 2 ");
+        
+        
     }
 }
